@@ -1,0 +1,18 @@
+{
+  "project": "Veda Technology Task 2 - Cohort & Retention Analysis",
+  "dataset": "UCI Online Retail (Dataset 352)",
+  "deliverables": [
+    "cohort tables",
+    "heatmap",
+    "retention curves",
+    "insights",
+    "Python",
+    "SQL",
+    "Excel",
+    "Jupyter",
+    "PDF",
+    "CI",
+    "deployment",
+    "rollback"
+  ]
+}
